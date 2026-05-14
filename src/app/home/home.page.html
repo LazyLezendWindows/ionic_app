@@ -1,0 +1,163 @@
+<ion-content fullscreen="true">
+  <main class="portfolio">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dhanush Bandari portfolio">DB</a>
+      <nav aria-label="Portfolio sections">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="grid-glow"></span>
+        <span class="scan-line"></span>
+      </div>
+
+      <div class="hero-copy">
+        <ion-badge>Available for Front-End Roles</ion-badge>
+        <p class="eyebrow">Hyderabad, India</p>
+        <h1>Dhanush Bandari</h1>
+        <p class="intro">
+          Front-End Developer building responsive, performance-minded web applications with Angular, Vue.js, TypeScript, and REST API integrations.
+        </p>
+        <div class="hero-actions">
+          <ion-button color="danger" href="mailto:{{ email }}">
+            <ion-icon name="mail-outline" slot="start"></ion-icon>
+            Contact Me
+          </ion-button>
+          <ion-button fill="outline" color="light" href="#experience">
+            View Work
+            <ion-icon name="arrow-forward" slot="end"></ion-icon>
+          </ion-button>
+        </div>
+      </div>
+
+      <aside class="profile-panel" aria-label="Profile highlights">
+        <div class="portrait-card">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85"
+            alt="Developer workspace with code editor"
+          />
+          <div class="portrait-overlay">
+            <span>Front-End Developer</span>
+            <strong>Angular · Vue · REST APIs</strong>
+          </div>
+        </div>
+
+        <div class="profile-stats">
+          <div>
+            <strong>20%</strong>
+            <span>Performance lift</span>
+          </div>
+          <div>
+            <strong>2022</strong>
+            <span>BSc Computers</span>
+          </div>
+        </div>
+
+        <dl>
+          <div>
+            <dt>Current Focus</dt>
+            <dd>Angular, Vue.js, TypeScript</dd>
+          </div>
+          <div>
+            <dt>Experience</dt>
+            <dd>Junior Front-End Developer</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Hyderabad, Telangana</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="section summary">
+      <div>
+        <p class="section-kicker">Objective</p>
+        <h2>Building useful interfaces with clean implementation and steady ownership.</h2>
+      </div>
+      <p>
+        I aim to use my technical knowledge and problem-solving skills to contribute to product teams, deliver reliable UI work, and keep improving through modern frontend practices.
+      </p>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="section-orbit" aria-hidden="true"></div>
+      <div class="section-heading">
+        <p class="section-kicker">Experience</p>
+        <h2>Junior Front-End Developer</h2>
+        <p>Caratred Technologies, Begumpet, Hyderabad</p>
+      </div>
+
+      <div class="experience-grid">
+        <article *ngFor="let item of experience">
+          <span *ngIf="item.metric">{{ item.metric }}</span>
+          <ion-icon name="briefcase" *ngIf="!item.metric"></ion-icon>
+          <p>{{ item.text }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="code-ribbon" aria-hidden="true">
+        <span>&lt;app-portfolio&gt;</span>
+        <span>const skills = ['Angular', 'Vue', 'TypeScript'];</span>
+        <span>deploy('Firebase Hosting')</span>
+      </div>
+      <div class="section-heading">
+        <p class="section-kicker">Skill Set</p>
+        <h2>Frontend stack with practical backend awareness.</h2>
+      </div>
+
+      <div class="skill-grid">
+        <article *ngFor="let group of skillGroups">
+          <ion-icon name="code-slash"></ion-icon>
+          <h3>{{ group.title }}</h3>
+          <div>
+            <span *ngFor="let skill of group.skills">{{ skill }}</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="education">
+      <article>
+        <p class="section-kicker">Education</p>
+        <h2>BSc Computers</h2>
+        <p>VGDC, Osmania University, Hyderabad, Telangana</p>
+        <strong>Graduated 2022 · CGPA 7.4</strong>
+      </article>
+
+      <article>
+        <p class="section-kicker">Core Competencies</p>
+        <ul>
+          <li *ngFor="let item of competencies">
+            <ion-icon name="layers"></ion-icon>
+            <span>{{ item }}</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <p class="section-kicker">Contact</p>
+        <h2>Let’s build something sharp and dependable.</h2>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:{{ email }}">
+          <ion-icon name="mail-outline"></ion-icon>
+          {{ email }}
+        </a>
+        <span>
+          <ion-icon name="location-outline"></ion-icon>
+          Hyderabad, India
+        </span>
+      </div>
+    </section>
+  </main>
+</ion-content>

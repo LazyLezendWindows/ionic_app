@@ -1,0 +1,22 @@
+<ion-content fullscreen="true">
+  <main class="privacy-page">
+    <ion-button fill="clear" color="light" routerLink="/login">
+      <ion-icon name="arrow-back" slot="start"></ion-icon>
+      Back
+    </ion-button>
+
+    <article>
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Your account data stays with the auth provider.</h1>
+      <p>
+        This app uses Firebase Authentication for email and password sign-in. The app stores only the active login session in the browser through Firebase Auth persistence.
+      </p>
+      <p>
+        Do not commit private service account keys, admin credentials, analytics secrets, or production environment files to a public repository. Public Firebase web config is expected in Angular environment files, while sensitive backend keys belong only in server-side infrastructure.
+      </p>
+      <p>
+        For production, enable Firebase email verification, configure authorized domains, restrict Firebase project access, and publish a full privacy policy matching your real data collection and legal requirements.
+      </p>
+    </article>
+  </main>
+</ion-content>

@@ -1,0 +1,96 @@
+<ion-content fullscreen="true">
+  <main class="auth-page">
+    <section class="auth-brand">
+      <a class="brand" routerLink="/privacy" aria-label="Privacy policy">N</a>
+      <p>Private streaming dashboard</p>
+    </section>
+
+    <section class="auth-panel">
+      <ion-segment [value]="mode()" (ionChange)="setMode($any($event.detail.value))">
+        <ion-segment-button value="login">
+          <ion-label>Sign In</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="register">
+          <ion-label>Create Account</ion-label>
+        </ion-segment-button>
+      </ion-segment>
+
+      <h1>{{ mode() === 'login' ? 'Welcome back' : 'Create your account' }}</h1>
+
+      <ion-note color="danger" *ngIf="firebaseMissing()">
+        Firebase credentials are missing. Add your web config in src/environments/environment.ts before using auth.
+      </ion-note>
+
+      <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <ion-item *ngIf="mode() === 'register'">
+          <ion-icon name="person" slot="start"></ion-icon>
+          <ion-input
+            label="Name"
+            label-placement="floating"
+            autocomplete="name"
+            formControlName="name"
+          ></ion-input>
+        </ion-item>
+        <p class="field-error" *ngIf="form.controls.name.touched && form.controls.name.invalid">
+          Enter your name.
+        </p>
+
+        <ion-item>
+          <ion-icon name="mail" slot="start"></ion-icon>
+          <ion-input
+            label="Email"
+            label-placement="floating"
+            autocomplete="email"
+            inputmode="email"
+            formControlName="email"
+          ></ion-input>
+        </ion-item>
+        <p class="field-error" *ngIf="form.controls.email.touched && form.controls.email.invalid">
+          Enter a valid email.
+        </p>
+
+        <ion-item>
+          <ion-icon name="lock-closed" slot="start"></ion-icon>
+          <ion-input
+            [type]="showPassword() ? 'text' : 'password'"
+            label="Password"
+            label-placement="floating"
+            autocomplete="current-password"
+            formControlName="password"
+          ></ion-input>
+          <ion-button
+            type="button"
+            fill="clear"
+            slot="end"
+            (click)="togglePassword()"
+            [attr.aria-label]="showPassword() ? 'Hide password' : 'Show password'"
+          >
+            <ion-icon [name]="showPassword() ? 'eye-off' : 'eye'"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <p class="field-error" *ngIf="form.controls.password.touched && form.controls.password.invalid">
+          Password must be at least 8 characters.
+        </p>
+
+        <ion-note color="warning" *ngIf="message()">{{ message() }}</ion-note>
+
+        <ion-button
+          class="submit"
+          type="submit"
+          expand="block"
+          color="danger"
+          [disabled]="loading() || firebaseMissing()"
+        >
+          <ion-spinner *ngIf="loading()" name="crescent"></ion-spinner>
+          <span *ngIf="!loading()">{{ mode() === 'login' ? 'Sign In' : 'Create Account' }}</span>
+        </ion-button>
+      </form>
+
+      <button class="reset" type="button" (click)="resetPassword()" [disabled]="loading() || firebaseMissing()">
+        Forgot password?
+      </button>
+
+      <a class="privacy-link" routerLink="/privacy">Privacy Policy</a>
+    </section>
+  </main>
+</ion-content>

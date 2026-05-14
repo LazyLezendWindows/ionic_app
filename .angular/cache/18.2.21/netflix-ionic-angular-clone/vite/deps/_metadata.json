@@ -1,0 +1,163 @@
+{
+  "hash": "a2d37bb4",
+  "configHash": "3cb611d9",
+  "lockfileHash": "0833170b",
+  "browserHash": "ec3a2cdd",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "bf1d82b6",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "e165d34b",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "71c43d13",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "8ac4bae8",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "2ad84724",
+      "needsInterop": false
+    },
+    "@ionic/angular/standalone": {
+      "src": "../../../../../../node_modules/@ionic/angular/fesm2022/ionic-angular-standalone.mjs",
+      "file": "@ionic_angular_standalone.js",
+      "fileHash": "53b2d1c2",
+      "needsInterop": false
+    },
+    "firebase/app": {
+      "src": "../../../../../../node_modules/firebase/app/dist/esm/index.esm.js",
+      "file": "firebase_app.js",
+      "fileHash": "1e24aa66",
+      "needsInterop": false
+    },
+    "firebase/auth": {
+      "src": "../../../../../../node_modules/firebase/auth/dist/esm/index.esm.js",
+      "file": "firebase_auth.js",
+      "fileHash": "128d1b1d",
+      "needsInterop": false
+    },
+    "ionicons": {
+      "src": "../../../../../../node_modules/ionicons/dist/index.js",
+      "file": "ionicons.js",
+      "fileHash": "478787df",
+      "needsInterop": false
+    },
+    "ionicons/icons": {
+      "src": "../../../../../../node_modules/ionicons/icons/index.mjs",
+      "file": "ionicons_icons.js",
+      "fileHash": "da004801",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "p-BgwEQWW6-UAEKMKFO": {
+      "file": "p-BgwEQWW6-UAEKMKFO.js"
+    },
+    "p-CneGxKsZ-G7UXF5DE": {
+      "file": "p-CneGxKsZ-G7UXF5DE.js"
+    },
+    "p-Cwv-vmkN-PEVV2LW7": {
+      "file": "p-Cwv-vmkN-PEVV2LW7.js"
+    },
+    "p-BmVRXR1y-V4OMQ33T": {
+      "file": "p-BmVRXR1y-V4OMQ33T.js"
+    },
+    "p-CBzELu-H-G6K3D3ZB": {
+      "file": "p-CBzELu-H-G6K3D3ZB.js"
+    },
+    "p-CU1SSH8_-SKZ5YWRP": {
+      "file": "p-CU1SSH8_-SKZ5YWRP.js"
+    },
+    "p-Cl0B-RWe-U3UIMQPM": {
+      "file": "p-Cl0B-RWe-U3UIMQPM.js"
+    },
+    "p-vEbVo2hO-TWHUTO3X": {
+      "file": "p-vEbVo2hO-TWHUTO3X.js"
+    },
+    "p-Cz5nLPGT-7DYWUDJM": {
+      "file": "p-Cz5nLPGT-7DYWUDJM.js"
+    },
+    "p-D6Ynv7Xh-RJ7Y6K57": {
+      "file": "p-D6Ynv7Xh-RJ7Y6K57.js"
+    },
+    "chunk-HVJC5OWA": {
+      "file": "chunk-HVJC5OWA.js"
+    },
+    "chunk-CJ22BBBG": {
+      "file": "chunk-CJ22BBBG.js"
+    },
+    "chunk-7KY32AE7": {
+      "file": "chunk-7KY32AE7.js"
+    },
+    "chunk-K54UEWXV": {
+      "file": "chunk-K54UEWXV.js"
+    },
+    "chunk-4IKAHEUL": {
+      "file": "chunk-4IKAHEUL.js"
+    },
+    "chunk-7Z46MIK4": {
+      "file": "chunk-7Z46MIK4.js"
+    },
+    "chunk-4ZJG6YXV": {
+      "file": "chunk-4ZJG6YXV.js"
+    },
+    "chunk-MJA5TOG2": {
+      "file": "chunk-MJA5TOG2.js"
+    },
+    "chunk-EHU3F7ZP": {
+      "file": "chunk-EHU3F7ZP.js"
+    },
+    "chunk-6A7AEZPH": {
+      "file": "chunk-6A7AEZPH.js"
+    },
+    "chunk-4QKZG6OY": {
+      "file": "chunk-4QKZG6OY.js"
+    },
+    "chunk-YFMKIZLE": {
+      "file": "chunk-YFMKIZLE.js"
+    },
+    "chunk-KTL35EQL": {
+      "file": "chunk-KTL35EQL.js"
+    },
+    "chunk-JRRVO33B": {
+      "file": "chunk-JRRVO33B.js"
+    },
+    "chunk-YK6JI44L": {
+      "file": "chunk-YK6JI44L.js"
+    },
+    "chunk-4DO5RKBN": {
+      "file": "chunk-4DO5RKBN.js"
+    },
+    "chunk-6CUSUCOD": {
+      "file": "chunk-6CUSUCOD.js"
+    },
+    "chunk-ZEL3XBUH": {
+      "file": "chunk-ZEL3XBUH.js"
+    },
+    "chunk-5JAIG4YD": {
+      "file": "chunk-5JAIG4YD.js"
+    },
+    "chunk-S3YC363S": {
+      "file": "chunk-S3YC363S.js"
+    },
+    "chunk-5K356HEJ": {
+      "file": "chunk-5K356HEJ.js"
+    }
+  }
+}
